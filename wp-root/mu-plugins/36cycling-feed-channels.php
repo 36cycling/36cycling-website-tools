@@ -117,7 +117,8 @@ function c36_ch_build($channel)
         }
         $title = $r['name'];
         if (stripos($title, 'Roompot') === false) {
-            $title = $brand . ' - ' . str_replace(' - Slider', '', $title);
+            // Zoals Channable: eerst het merk ervoor, dan " - Slider" eruit ("Slider - Wielershirt" → "36Cycling - Wielershirt").
+            $title = str_replace(' - Slider', '', $brand . ' - ' . $title);
         }
         if ($r['size'] !== '') {
             $title .= ' - Maat ' . $r['size'];
@@ -245,6 +246,8 @@ function c36_ch_category($title)
     $fk = 'Kleding en accessoires > Kleding > Kleding voor actieve bezigheden > Sportieve fietskleding';
     $acc = 'Sportartikelen > Buitenrecreatie > Fietsen (sport) > Fietskleding en -accessoires';
     return c36_ch_first_match($title, [
+        'ipad' => 'Elektronica > Accessoires voor elektronica > Computeronderdelen > Onderdelen voor tablets > Behuizingen en shells voor tablets',
+        't-shirt' => 'Kleding en accessoires > Kleding > Kleding voor actieve bezigheden',
         'lange wielerbroek' => $fk . ' > Lange fietsbroeken', 'lange dames fietsbroek' => $fk . ' > Lange fietsbroeken',
         'lange fietsbroek' => $fk . ' > Lange fietsbroeken',
         'wielerbroek' => $fk . ' > Korte fietsbroeken en fietsondergoed', 'fietsbroek' => $fk . ' > Korte fietsbroeken en fietsondergoed',
