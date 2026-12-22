@@ -44,7 +44,7 @@ Article 3 – Formation of the agreement, samples, intellectual property
 === 19
 <strong>3.3</strong> If 36 Cycling shows or provides documentation, an image, a sample or a model to the CLIENT, this is done for indicative purposes only, without the performance having to correspond to it, unless and insofar as the parties expressly agree otherwise. If a sample or trial shipment is retained by the CLIENT, 36 Cycling is entitled to charge for that shipment at its normal prices. Custom made clothing made especially for the customer will always be charged to the customer.
 === 20
-<strong>3.4</strong> In the case of digital samples, 36 Cycling is not responsible for any optical colour difference between the image and reality. The specified PMS colour is decisive in this respect. If the CLIENT specifies incorrect PMS numbers, the CLIENT is responsible and any costs of the products or of correcting them shall be borne by the CLIENT.
+<strong>3.4</strong> In the case of digital samples, 36 Cycling is not responsible for any optical colour difference between the image and reality. The specified PMS colour is decisive in this respect. If the CLIENT specifies incorrect PMS numbers, the CLIENT is responsible and any costs of the products or of correcting them shall be borne by the CLIENT. With garments made from different fabrics, colours, including white, may differ slightly from one fabric to another. This is inherent to the material and does not constitute a defect.
 === 21
 <strong>3.5</strong> All intellectual property rights associated with the Product, for example in quotations, drawings and other documents made available – both digital and physical – are vested in 36 Cycling. These may only be made available to a third party if 36 Cycling, upon request, grants written permission to do so. 36 Cycling is entitled to demand the return of these documents at any time it deems appropriate. If the CLIENT does not return the documents demanded by 36 Cycling, or makes them available to third parties without the permission of 36 Cycling, the CLIENT shall forfeit a penalty of EUR 2,000.00 per occurrence, without prejudice to the right of 36 Cycling to claim damages.
 === 22
@@ -473,3 +473,5 @@ None of the above applies in the event of intent and/or gross negligence on the 
 You are not permitted to set off any alleged claim for damages against any amount that 36 Cycling owes you under any agreement between 36 Cycling and you.
 === 234
 Natural persons or legal entities employed by 36 Cycling and/or used by 36 Cycling in the performance of any agreement between you and 36 Cycling, and against whom you claim damages, may also invoke the above provisions under the heading "liability".
+=== 235
+<strong>3.</strong> With garments made from different fabrics, colours, including white, may differ slightly from one fabric to another. This is inherent to the material and does not constitute a defect.
