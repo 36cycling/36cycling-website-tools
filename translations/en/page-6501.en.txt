@@ -1,12 +1,12 @@
 @title: Custom cycling jersey from 1 piece
 @slug: custom-cycling-jersey-from-1-piece
 @path_en: /en/custom-cycling-jersey-from-1-piece/
-@yoast_title: Custom Cycling Jersey From 1 Piece, Printed Fast | 36 Cycling
-@yoast_metadesc: Need a custom cycling jersey in small numbers, or even just 1 piece? We quickly print our standard cycling jersey with your logo or text.
-@yoast_focuskw: custom cycling jersey from 1 piece
+@yoast_title: Custom Cycling Jersey with Your Own Logo | 36 Cycling
+@yoast_metadesc: A custom cycling jersey with your logo or in a fully custom design. Need it fast? We print our standard jersey (€ 89) from just 1 piece, within a few days.
+@yoast_focuskw: custom cycling jersey
 
 === 1
-Custom cycling jersey from 1 piece
+Custom cycling jersey
 === 2
 Cyclist in a navy blue cycling jersey with their own logo
 === 3
@@ -59,3 +59,7 @@ We make a proposal and show you a 3D sketch. Once you approve it, all we need ar
 Need shorts as well?
 === 27
 That's possible too. We also keep these in stock, in black.
+=== 28
+At 36 Cycling there are two ways to get a custom cycling jersey. Want a fully custom design in the colours of your team or club? Then we make the jersey completely to order, from 5 pieces and within 3 to 5 weeks: see <a href="https://www.36cycling.com/en/custom-cycling-clothing/" data-type="page" data-id="6518">custom cycling clothing</a>. Only need a few jerseys, or need them fast? Then we print our standard jersey with your logo or text, from just 1 piece and within a few days.
+=== 29
+A custom cycling jersey from 1 piece, within a few days

@@ -1,12 +1,12 @@
 @title: Wielershirt bedrukken vanaf 1 stuk
 @slug: snel-wielershirt-bedrukken
 @path: /nl/snel-wielershirt-bedrukken/
-@yoast_title: Wielerkleding in lage aantallen bedrukken | 36 Cycling
-@yoast_metadesc: Wielershirt in enkele stuks of zelfs maar 1 stuk laten bedrukken? Ons standaard wielershirt bedrukken we snel met jouw logo of tekst.
-@yoast_focuskw: wielershirt bedrukken vanaf 1 stuk
+@yoast_title: Wielershirt bedrukken met je eigen logo | 36 Cycling
+@yoast_metadesc: Wielershirt bedrukken met je logo of in een volledig eigen ontwerp. Snel nodig? Ons standaardshirt (€ 89) bedrukken we al vanaf 1 stuk, binnen enkele dagen.
+@yoast_focuskw: wielershirt bedrukken
 
 === 1
-Wielershirt bedrukken vanaf 1 stuk
+Wielershirt bedrukken
 === 2
 Wielrenner in een donkerblauw wielershirt met eigen logo
 === 3
@@ -59,3 +59,7 @@ We maken een voorstel en laten je een 3D schets zien. Als dit akkoord is, hebben
 Ook een broek nodig?
 === 27
 Dat kan ook. Ook deze hebben we op voorraad in de kleur zwart.
+=== 28
+Een wielershirt bedrukken kan bij 36 Cycling op twee manieren. Wil je een volledig eigen ontwerp in de kleuren van je team of club? Dan maken we het shirt helemaal op maat, vanaf 5 stuks en binnen 3 tot 5 weken: zie <a href="https://www.36cycling.com/nl/wielerkleding-bedrukken/" data-type="page" data-id="6280">wielerkleding bedrukken</a>. Heb je maar een paar shirts nodig, of moet het snel? Dan bedrukken we ons standaardshirt met je logo of tekst, al vanaf 1 stuk en binnen enkele dagen.
+=== 29
+Wielershirt bedrukken vanaf 1 stuk, binnen enkele dagen
