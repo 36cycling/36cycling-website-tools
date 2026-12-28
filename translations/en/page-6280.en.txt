@@ -1,8 +1,8 @@
 @title: Custom Cycling Clothing
 @slug: custom-cycling-clothing
 @path_en: /en/custom-cycling-clothing/
-@yoast_title: Custom Cycling Clothing in Your Own Design | 36 Cycling
-@yoast_metadesc: Custom cycling clothing in your own design? At 36 Cycling you create a unique cycling jersey for your team or club. Fast delivery, from just 5 pieces. Free quote.
+@yoast_title: Custom Cycling Clothing for Your Team or Club | 36 Cycling
+@yoast_metadesc: Custom cycling clothing for your team, club or company. Free 3D design, Dutch fit, from 5 pieces, delivered within 3 to 5 weeks. Request a quote.
 @yoast_focuskw: custom cycling clothing
 
 === 1
@@ -18,7 +18,7 @@ Request a quote
 === 6
 Start your design
 === 7
-From 5 pieces. Delivered within 3 to 5 weeks. You see the complete kit in 3D before you approve.
+At 36 Cycling you get cycling clothing printed in the colours and with the logo of your team, club or company. We create the design, you approve it, and we produce jerseys, shorts and jackets in professional quality, with a Dutch fit.<br><br>From 5 pieces. Delivered within 3 to 5 weeks. You see the complete kit in 3D before you approve.
 === 8
 =
 === 9
@@ -64,7 +64,7 @@ Rotterdam Philharmonic Orchestra
 === 29
 =
 === 30
-How it works
+How custom cycling clothing works
 === 31
 from sketch to delivery
 === 32
@@ -92,7 +92,7 @@ We agree on a clear delivery date together. And we stick to it!<br>Special reque
 === 43
 TEAMWEAR COLLECTION
 === 44
-Thought through down to the last detail
+Cycling jerseys, bib shorts and jackets to customise
 === 45
 Jerseys
 === 46

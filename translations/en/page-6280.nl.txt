@@ -18,7 +18,7 @@ Classic
 === 6
 Start je design
 === 7
-Vanaf 5 stuks. Binnen 3 tot 5 weken geleverd. Je ziet het complete tenue in 3D voordat je akkoord geeft.
+Bij 36 Cycling laat je wielerkleding bedrukken in de kleuren en met het logo van je team, club of bedrijf. Wij maken het ontwerp, jij geeft akkoord en wij produceren shirts, broeken en jacks in professionele kwaliteit, met een Nederlandse pasvorm.<br><br>Vanaf 5 stuks. Binnen 3 tot 5 weken geleverd. Je ziet het complete tenue in 3D voordat je akkoord geeft.
 === 8
 var:preset|spacing|50
 === 9
@@ -64,7 +64,7 @@ var:preset|spacing|40
 === 29
 var:preset|spacing|70
 === 30
-Hoe het werkt
+Zo werkt wielerkleding bedrukken
 === 31
 van schets tot levering
 === 32
@@ -92,7 +92,7 @@ We spreken een duidelijke leverdatum met elkaar af. En we houden ons daaraan!<br
 === 43
 TEAMWEAR COLLECTIE
 === 44
-Tot in de puntjes doordacht
+Wielershirts, wielerbroeken en jacks om te bedrukken
 === 45
 Shirts
 === 46

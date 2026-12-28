@@ -1,9 +1,9 @@
 @title: Home
 @slug: home
 @path_en: /en/
-@yoast_title: Custom Cycling Clothing | Custom Cycling Jerseys & Team Kits | 36 Cycling
-@yoast_metadesc: 36 Cycling is your specialist in custom cycling clothing. Design your own team kit in 3D or choose from our range of top-quality cycling apparel.
-@yoast_focuskw: custom cycling clothing
+@yoast_title: 36 Cycling | Custom cycling kit and teamwear
+@yoast_metadesc: Custom cycling kit for teams, clubs and companies: your own design in 3D, a Dutch fit and your own team web shop. Or shop directly in our web shop.
+@yoast_focuskw: custom cycling kit
 
 === 1
 =
@@ -12,7 +12,7 @@
 === 3
 =
 === 4
-Custom cycling clothing
+Custom cycling kit for teams, clubs and companies
 === 5
 Your team. Your design. Pro-level cycling kit.
 === 6

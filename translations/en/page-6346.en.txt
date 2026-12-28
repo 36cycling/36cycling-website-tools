@@ -1,7 +1,7 @@
 @title: Cycling clothing design
 @slug: cycling-clothing-design
 @path_en: /en/cycling-clothing-design/
-@yoast_title: Design Your Own Cycling Kit in 3D, Yourself or With Our Design Team | 36 Cycling
+@yoast_title: Design Your Own Cycling Kit and Jersey in 3D | 36 Cycling
 @yoast_metadesc: Design your own cycling clothing in our 3D design tool or let our design team create it. Free and without obligation, with design tips and inspiration.
 @yoast_focuskw: design your own cycling kit
 
